@@ -1,6 +1,7 @@
 Egypt has 16 sites available for physiotherapy for many diseases, especially the most famous rheumatic and psoriasis diseases in Helwan, most notably the city of Shifa in the Holy Valley in South Sinai, Wadi Mariout and Wadi Al Natroun Al Gharbi, the oasis of Amoun and Ain Sokhna in the Red Sea Governorate, In the Red Sea, and others.
 
-**Get best [Hurghada Excursions](https://hurghadalovers.com/hurghada-excursions/) prices and last offer  Buchung  [Ausflüge Hurghada](https://hurghadalovers.com/ausfluge-delfintour/) **
+**Get best [Hurghada Excursions](https://hurghadalovers.com/hurghada-excursions/) prices and last offer  Buchung  [Ausflüge Hurghada](https://hurghadalovers.com/ausfluge-delfintour/)**
+
 The number of eyes distributed in most of Egypt is estimated at 1,356, of which 5 are in Helwan, 3 in Ain al-Sira, 36 in Fayoum, 4 in Wadi Rayan, 33 in the Sinai Peninsula, 315 in the Marine Oasis and 106 in Siwa Oasis. 
 The huge number of the estimated 564 oases, 188 in Kharga and 75 in Al-Farafra and the rest spread in the Gulf of Suez, Al-Qattara and Wadi Al-Natroun.
 

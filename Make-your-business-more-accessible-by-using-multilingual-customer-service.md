@@ -13,7 +13,8 @@ For maintaining and creating a great culture of [multilingual customer service](
 **●	Brand customization**
                    For multilingual customer services, it doesn’t matter if you are doing business in a certain country or a city. You need to customize your brand in a way that multiple people from multiple cultures can approach your brand. That is the reason it should have content that attracts people all over the world. So, keep this point in your mind to diversify your idea of the brand and the content of it so you can get as many customers globally as you can.
 
-![](https://www.novinite.com/media/images/2009-09/photo_verybig_108141.jpg)
+![](https://www.24seventalent.com/blog/wp-content/uploads/2017/10/Multilingual.jpg)
+
 **●	Use social media**
                 Another tool for making a better performance of multilingual customer services is to use social media as a medium for different language speakers. As there is a chance that your customer is at least at one platform on social media. Many networks assist in many foreign languages. Hence, your customers can easily get help from that medium. You can have a monitoring tool on your social media networks so you can have an instant alert from your particular customer.
 

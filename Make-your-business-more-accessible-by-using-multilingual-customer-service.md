@@ -5,7 +5,8 @@ Extraordinary communication makes your business successful in the longer run. Ev
 For maintaining and creating a great culture of [multilingual customer service](https://www.commbox.io/multilingual-customer-services-why-you-should-offer-it/) you need to keep the following points in mind:
 
 **●	Hire Native speakers as a customer service representative**
-                  Customer support is the front face of any organization through which customers can contact for their multiple queries. For a smooth and understandable support team, you should hire people who are actively supporting and can easily understand the language of the person over the phone or in person. If you will hire different language speakers then customers will be satisfied and confidently let the local speaker know their issues and get sorted easily.
+
+Customer support is the front face of any organization through which customers can contact for their multiple queries. For a smooth and understandable support team, you should hire people who are actively supporting and can easily understand the language of the person over the phone or in person. If you will hire different language speakers then customers will be satisfied and confidently let the local speaker know their issues and get sorted easily.
 
 **●	Guide self-service in native languages**
                        Knowledge guidance of your product or other services should be available in multiple languages so that one could get the answers in their language so they do not need to struggle for that. This option can play a great role in establishing a successful business of yours to many people globally. As that becomes convenient for many people who do not want to communicate the customer support team as they can simply get the knowledge online via websites or live chat etc.
